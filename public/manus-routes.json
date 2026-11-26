@@ -1,0 +1,19 @@
+{
+  "routes": [
+    {"path":"/","title":"La Castle — Private Aviation Concierge"},
+    {"path":"/operators","title":"Audited Charter & Airline Operators — La Castle"},
+    {"path":"/fleet","title":"Audited Charter Fleet & Specifications — La Castle"},
+    {"path":"/fleet/:slug","title":"Aircraft Technical Specifications — La Castle"},
+    {"path":"/vendors","title":"Verified Charter & Airline Operators — La Castle"},
+    {"path":"/vendors/:id","title":"Charter Partner Detail"},
+    {"path":"/services","title":"Concierge Services"},
+    {"path":"/how-it-works","title":"How It Works"},
+    {"path":"/trust","title":"Membership & Verification"},
+    {"path":"/about","title":"About La Castle"},
+    {"path":"/contact","title":"FAQ & Contact — La Castle"},
+    {"path":"/faq","title":"FAQ & Contact — La Castle"},
+    {"path":"/legal","title":"Legal & Policies"},
+    {"path":"/request","title":"Request a Charter"},
+    {"path":"/admin/inbox","title":"Enquiry Inbox"}
+  ]
+}
